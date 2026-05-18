@@ -1,0 +1,408 @@
+================================================================================
+                        Web自动化测试框架代码说明文档
+================================================================================
+
+本框架基于 Playwright + Pytest + Allure 构建，采用 Page Object Model (POM) 设计模式。
+
+
+================================================================================
+一、项目结构
+================================================================================
+
+WebTest/
+├── config/                 # 配置模块
+│   ├── __init__.py
+│   ├── config.py          # 配置类（单例模式）
+│   └── config.yaml        # 配置文件
+├── core/                   # 核心模块
+│   ├── __init__.py
+│   ├── base_page.py       # 基础页面类（Playwright封装）
+│   ├── browser.py         # 浏览器管理类
+│   └── logger.py          # 日志模块
+├── pages/                  # 页面对象模块
+│   ├── __init__.py
+│   ├── base_page.py       # 页面基类
+│   ├── login_page.py      # 登录页面
+│   ├── home_page.py       # 主页页面
+│   └── product_page.py    # 产品页面
+├── utils/                  # 工具模块
+│   ├── __init__.py
+│   ├── yaml_util.py       # YAML工具
+│   └── screenshot.py       # 截图工具
+├── tests/                  # 测试模块
+│   ├── __init__.py
+│   ├── conftest.py        # pytest配置和fixture
+│   ├── test_login.py      # 登录测试
+│   ├── test_cart.py       # 购物车测试
+│   ├── test_navigation.py # 导航测试
+│   ├── test_inputs.py     # 输入/按钮测试
+│   └── test_order.py      # 端到端测试
+├── data/                   # 测试数据
+│   └── login.yaml         # 登录测试数据
+├── reports/                # 测试报告
+│   ├── allure-results/    # Allure原始数据
+│   └── allure-report/     # Allure HTML报告
+└── logs/                   # 日志文件
+
+
+================================================================================
+二、配置模块 (config/)
+================================================================================
+
+【config.yaml】- 配置文件
+--------------------------------------------------------------------------------
+base_url: 测试网站地址
+browser: 浏览器类型 (chromium/firefox/webkit)
+headless: 是否无头模式运行
+timeout: 默认超时时间(毫秒)
+navigation_timeout: 导航超时时间
+viewport: 浏览器窗口大小
+screenshot_on_failure: 失败时自动截图
+log_level: 日志级别
+
+【config.py】- 配置类
+--------------------------------------------------------------------------------
+- Config 类：单例模式，从 config.yaml 读取配置
+- 提供 get() 方法支持点号路径读取嵌套配置
+- 提供常用配置的 property 属性：base_url, browser_type, headless, timeout 等
+
+
+================================================================================
+三、核心模块 (core/)
+================================================================================
+
+【browser.py】- 浏览器管理
+--------------------------------------------------------------------------------
+BrowserManager 类：
+- start()：启动 Playwright
+- launch()：启动浏览器实例，支持 chromium/firefox/webkit
+- new_context()：创建浏览器上下文，可设置 viewport、locale、permissions 等
+- new_page()：创建新页面
+- goto()：导航到URL，自动处理相对/绝对路径
+- _setup_page_listeners()：设置控制台消息和页面错误的监听器
+- stop()：关闭所有资源
+
+辅助函数：
+- launch_browser()：快速启动浏览器
+- launch_browser_with_trace()：启动浏览器并开启追踪
+- save_trace()：保存追踪文件
+
+【logger.py】- 日志模块
+--------------------------------------------------------------------------------
+Logger 类：单例模式，输出到控制台和文件
+- 控制台输出：INFO级别
+- webtest.log：DEBUG级别，包含所有日志
+- error.log：ERROR级别，仅包含错误日志
+- 支持日志轮转（单文件最大10MB，保留10个备份）
+
+日志级别：DEBUG < INFO < WARNING < ERROR < CRITICAL
+
+【base_page.py】- Playwright基础封装 (core/base_page.py)
+--------------------------------------------------------------------------------
+BasePage 类：封装 Playwright Page 的常用操作
+
+鼠标操作：
+- click(locator): 点击元素
+- double_click(locator): 双击
+- right_click(locator): 右键点击
+- hover(locator): 悬停
+- drag_and_drop(source, target): 拖拽
+
+输入操作：
+- input(locator, text): 输入文本
+- input_slowly(locator, text): 逐字输入（模拟人工）
+- press(locator, key): 按键
+- clear(locator): 清空输入框
+
+元素状态判断：
+- is_visible(locator): 是否可见
+- is_enabled(locator): 是否启用
+- is_disabled(locator): 是否禁用
+- is_checked(locator): 是否选中
+- get_text(locator): 获取文本
+- get_attribute(locator, attr): 获取属性值
+
+等待操作：
+- wait_for_selector(locator, state): 等待元素状态
+- wait_for_url(url): 等待URL变化
+- wait_for_load_state(state): 等待页面加载状态
+
+其他操作：
+- count(locator): 统计元素数量
+- screenshot(name): 截图
+- scroll_by(x, y): 滚动页面
+- get_cookies() / delete_cookies(): Cookie管理
+- new_tab(url): 打开新标签页
+- select_option(locator, value): 下拉框选择
+- upload_file(locator, path): 文件上传
+
+
+================================================================================
+四、页面对象模块 (pages/)
+================================================================================
+
+【base_page.py】- 页面基类
+--------------------------------------------------------------------------------
+PageBase(BasePage) 类：
+- navigate_to(url): 导航到指定URL
+- wait_page_loaded(): 等待页面加载完成
+- get_current_url(): 获取当前URL
+- refresh(): 刷新页面
+- get_page_title(): 获取页面标题
+
+【login_page.py】- 登录页面
+--------------------------------------------------------------------------------
+LoginPage(PageBase) 类：
+
+元素定位器：
+- username_input: "#user-name"
+- password_input: "#password"
+- login_button: "#login-button"
+- error_message: "[data-test='error']"
+
+方法：
+- login(username, password): 执行登录
+- is_login_success(): 判断登录是否成功（检查URL含inventory）
+- is_login_page(): 判断是否在登录页
+- is_error_displayed(): 错误提示是否显示
+- get_error_message(): 获取错误提示文本
+- wait_for_url(substring): 等待URL包含指定字符串
+
+【home_page.py】- 主页
+--------------------------------------------------------------------------------
+HomePage(PageBase) 类：
+
+元素定位器：
+- menu_button: "#react-burger-menu-btn" (菜单按钮)
+- logout_link: "#logout_sidebar_link" (登出链接)
+- close_menu: "#react-burger-cross-btn" (关闭菜单)
+- inventory_list: ".inventory_list" (商品列表)
+- shopping_cart: ".shopping_cart_link" (购物车)
+
+方法：
+- open_menu(): 打开侧边菜单
+- close_menu_panel(): 关闭侧边菜单
+- logout(): 登出
+- go_to_about(): 跳转About页面
+- reset_app_state(): 重置应用状态
+- is_logged_in(): 是否已登录
+- get_inventory_count(): 获取商品数量
+- add_item_to_cart(index): 添加商品到购物车
+- go_to_cart(): 进入购物车
+
+【product_page.py】- 产品页面
+--------------------------------------------------------------------------------
+ProductPage(PageBase) 类：
+
+方法：
+- add_product(index): 添加单个商品
+- remove_product(index): 移除单个商品
+- add_all_products(): 添加所有商品
+- get_product_count(): 获取商品数量
+- get_product_names(): 获取所有商品名称
+- get_product_prices(): 获取所有商品价格
+- go_to_cart(): 进入购物车
+- get_cart_count(): 获取购物车商品数量
+
+
+================================================================================
+五、工具模块 (utils/)
+================================================================================
+
+【yaml_util.py】- YAML操作工具
+--------------------------------------------------------------------------------
+函数：
+- read_yaml(path): 读取YAML文件
+- write_yaml(path, data): 写入YAML文件
+- get_yaml_data(path, *keys): 获取嵌套的YAML数据
+- update_yaml_data(path, updates): 更新YAML数据
+- load_login_data(): 加载登录测试数据
+
+YamlData 类：
+- load(path): 加载文件（带缓存）
+- get(path, *keys): 获取数据
+- clear_cache(): 清除缓存
+
+【screenshot.py】- 截图工具
+--------------------------------------------------------------------------------
+Screenshot 类：
+- capture(page, name, full_page): 页面截图
+- capture_on_failure(page, test_name): 失败时截图
+- capture_element(page, locator, name): 元素截图
+- capture_full_page(page, name): 全页面截图
+
+辅助函数：
+- take_screenshot(): 截图
+- take_full_screenshot(): 全页面截图
+- take_element_screenshot(): 元素截图
+
+
+================================================================================
+六、测试模块 (tests/)
+================================================================================
+
+【conftest.py】- pytest配置和Fixture
+--------------------------------------------------------------------------------
+Session级Fixture：
+- browser_config: 浏览器配置
+- base_url: 基础URL
+- yaml_cache: YAML数据缓存
+
+Function级Fixture：
+- page: 浏览器页面（自动管理生命周期，失败时自动截图）
+- page_with_trace: 启用追踪的页面
+- logged_in_page: 已登录的页面
+- api_client: API客户端
+- wait_for_page_load: 页面加载等待
+- switch_page: 标签页切换
+
+Hook函数：
+- pytest_configure: 测试配置
+- pytest_runtest_setup: 测试开始前记录日志
+- pytest_runtest_teardown: 测试结束后记录日志
+- pytest_runtest_makereport: 失败时标记截图
+- pytest_collection_modifyitems: 为测试添加依赖标记
+
+【test_login.py】- 登录功能测试
+--------------------------------------------------------------------------------
+TestLogin 类：
+- test_login_success: 有效用户登录成功
+- test_login_failure: 无效用户登录失败（参数化测试）
+- test_login_data_driven: 数据驱动登录测试
+- test_locked_user_login: 锁定用户登录失败
+- test_empty_username_login: 空用户名登录
+- test_empty_password_login: 空密码登录
+
+【test_cart.py】- 购物车功能测试
+--------------------------------------------------------------------------------
+TestCart 类：
+- test_add_to_cart: 添加商品到购物车
+- test_go_to_cart: 进入购物车页面
+
+【test_navigation.py】- 导航功能测试
+--------------------------------------------------------------------------------
+TestNavigation 类：
+- test_open_menu: 打开菜单
+- test_close_menu: 关闭菜单
+
+TestNavigationUrl 类：
+- test_navigate_to_login: 导航到登录页
+- test_get_current_url: 获取当前URL
+
+【test_inputs.py】- 输入/按钮功能测试
+--------------------------------------------------------------------------------
+TestInputs 类：
+- test_clear_input: 清除输入框内容
+
+TestButtons 类：
+- test_login_button_visible: 登录按钮可见
+- test_login_button_enabled: 登录按钮可用
+
+【test_order.py】- 端到端功能测试
+--------------------------------------------------------------------------------
+TestEndToEnd 类：
+- test_complete_login_flow: 完整登录流程
+- test_navigate_to_home_after_login: 登录后返回首页
+
+TestLogout 类：
+- test_login_state: 登录状态验证
+
+TestMultipleTabs 类：
+- test_new_tab: 多标签页操作
+
+TestWaits 类：
+- test_wait_for_load_state: 等待页面加载
+- test_wait_for_selector: 等待元素出现
+
+TestElementStates 类：
+- test_input_enabled_state: 输入框启用状态
+- test_button_enabled_state: 按钮启用状态
+
+TestScrollAndMouse 类：
+- test_scroll_by: 页面滚动
+
+TestCookies 类：
+- test_get_cookies: 获取Cookie
+- test_clear_cookies: 清除Cookie
+
+TestScreenshots 类：
+- test_capture_page_screenshot: 页面截图
+- test_capture_full_page_screenshot: 全页面截图
+
+TestErrorMessages 类：
+- test_wrong_credentials_error: 错误凭据提示
+- test_get_error_message: 获取错误消息
+
+TestFormValidation 类：
+- test_empty_form_submission: 空表单提交
+- test_partial_form_submission: 部分填写表单
+
+
+================================================================================
+七、Allure报告标签说明
+================================================================================
+
+@allure.feature("功能模块"): 功能模块名称
+@allure.story("功能故事"): 功能子模块
+@allure.title("测试用例标题"): 测试用例显示标题
+@pytest.mark.parametrize(): 参数化测试
+
+
+================================================================================
+八、运行命令
+================================================================================
+
+# 运行所有测试
+pytest tests/ -v
+
+# 运行特定测试文件
+pytest tests/test_login.py -v
+
+# 运行并生成Allure报告
+pytest tests/ -v --alluredir=./reports/allure-results
+allure generate ./reports/allure-results -o ./reports/allure-report --clean
+allure open ./reports/allure-report
+
+# 运行并生成HTML报告
+pytest tests/ -v --html=reports/report.html --self-contained-html
+
+
+================================================================================
+九、等待机制说明
+================================================================================
+
+框架提供三种等待方式：
+
+1. 显式等待（推荐）：
+   page.wait_for_url("**/inventory**", timeout=10000)
+   page.wait_for_load_state("load")
+   page.wait_for_selector("#button", state="visible", timeout=5000)
+
+2. 隐式等待（配置文件中设置）：
+   timeout: 30000 (毫秒)
+
+3. 强制等待（慎用）：
+   import time
+   time.sleep(1)
+
+
+================================================================================
+十、常见问题
+================================================================================
+
+Q: 如何切换测试网站？
+A: 修改 config/config.yaml 中的 base_url
+
+Q: 如何添加新的测试页面？
+A: 1. 在 pages/ 创建新页面类，继承 PageBase
+   2. 定义元素定位器和操作方法
+   3. 在 tests/ 创建测试文件
+
+Q: 如何添加测试数据？
+A: 在 data/login.yaml 中添加，或使用 @pytest.mark.parametrize 装饰器
+
+Q: 失败时自动截图在哪里？
+A: 截图保存在 reports/ 目录，命名规则：fail_{页面名}.png
+
+
+================================================================================

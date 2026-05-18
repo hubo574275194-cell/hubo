@@ -1,0 +1,4 @@
+2026-05-14 16:41:23,235 - WebTest - INFO - 开始执行测试用例: test_get_users
+2026-05-14 16:41:23,236 - WebTest - INFO - API Request: GET https://jsonplaceholder.typicode.com/users
+2026-05-14 16:41:23,442 - WebTest - INFO - API Response: 200
+2026-05-14 16:41:23,443 - WebTest - INFO - 测试用例执行完成: test_get_users

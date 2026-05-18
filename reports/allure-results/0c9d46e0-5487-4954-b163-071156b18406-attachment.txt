@@ -1,0 +1,2 @@
+2026-05-13 15:56:43,684 - WebTest - INFO - 开始执行测试用例: test_open_menu
+2026-05-13 15:56:45,593 - WebTest - INFO - 测试用例执行完成: test_open_menu

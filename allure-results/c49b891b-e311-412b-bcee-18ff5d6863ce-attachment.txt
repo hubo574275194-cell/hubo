@@ -1,0 +1,2 @@
+2026-05-14 16:41:33,871 - WebTest - INFO - 开始执行测试用例: test_go_to_cart
+2026-05-14 16:41:36,289 - WebTest - INFO - 测试用例执行完成: test_go_to_cart

@@ -1,0 +1,2 @@
+2026-05-14 16:43:01,394 - WebTest - INFO - 开始执行测试用例: test_wait_for_load_state
+2026-05-14 16:43:05,215 - WebTest - INFO - 测试用例执行完成: test_wait_for_load_state

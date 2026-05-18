@@ -1,0 +1,2 @@
+2026-05-03 16:00:04,306 - WebTest - INFO - 开始执行测试用例: test_locked_user_login
+2026-05-03 16:00:06,018 - WebTest - INFO - 测试用例执行完成: test_locked_user_login

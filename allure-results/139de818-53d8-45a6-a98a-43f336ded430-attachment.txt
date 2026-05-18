@@ -1,0 +1,5 @@
+[32mINFO    [0m WebTest:logger.py:112 开始执行测试用例: test_get_single_user
+[32mINFO    [0m WebTest:logger.py:112 API Request: GET https://jsonplaceholder.typicode.com/users/1
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /users/1 HTTP/1.1" 200 None
+[32mINFO    [0m WebTest:logger.py:112 API Response: 200
+[32mINFO    [0m WebTest:logger.py:112 测试用例执行完成: test_get_single_user

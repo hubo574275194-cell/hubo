@@ -1,0 +1,4 @@
+2026-05-14 16:41:21,197 - WebTest - INFO - 开始执行测试用例: test_delete_request
+2026-05-14 16:41:21,198 - WebTest - INFO - API Request: DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:21,468 - WebTest - INFO - API Response: 200
+2026-05-14 16:41:21,469 - WebTest - INFO - 测试用例执行完成: test_delete_request

@@ -1,0 +1,2 @@
+[32mINFO    [0m WebTest:logger.py:112 开始执行测试用例: test_navigate_to_home_after_login
+[32mINFO    [0m WebTest:logger.py:112 测试用例执行完成: test_navigate_to_home_after_login

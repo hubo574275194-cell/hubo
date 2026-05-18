@@ -1,0 +1,4 @@
+2026-05-14 16:41:22,591 - WebTest - INFO - 开始执行测试用例: test_parametrized_get[1-200]
+2026-05-14 16:41:22,593 - WebTest - INFO - API Request: GET https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:22,796 - WebTest - INFO - API Response: 200
+2026-05-14 16:41:22,798 - WebTest - INFO - 测试用例执行完成: test_parametrized_get[1-200]

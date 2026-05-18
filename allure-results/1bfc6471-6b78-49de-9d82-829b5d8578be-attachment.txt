@@ -1,0 +1,4 @@
+2026-05-14 16:41:23,663 - WebTest - INFO - 开始执行测试用例: test_404_error
+2026-05-14 16:41:23,665 - WebTest - INFO - API Request: GET https://jsonplaceholder.typicode.com/nonexistent
+2026-05-14 16:41:23,870 - WebTest - INFO - API Response: 404
+2026-05-14 16:41:23,872 - WebTest - INFO - 测试用例执行完成: test_404_error

@@ -1,0 +1,2 @@
+2026-05-03 16:00:57,166 - WebTest - INFO - 开始执行测试用例: test_wait_for_selector
+2026-05-03 16:00:59,354 - WebTest - INFO - 测试用例执行完成: test_wait_for_selector

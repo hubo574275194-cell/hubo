@@ -1,0 +1,592 @@
+2026-05-01 15:23:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:23:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:12 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:12 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:26 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:26 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:52 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:52 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:24:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:25:01 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Access to fetch at 'https://submit.backtrace.io/UNIVERSE/TOKEN/json' from origin 'https://www.saucedemo.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-05-01 15:25:01 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_FAILED
+2026-05-01 15:25:10 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:25:13 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Access to fetch at 'https://submit.backtrace.io/UNIVERSE/TOKEN/json' from origin 'https://www.saucedemo.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-05-01 15:25:13 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_FAILED
+2026-05-01 15:25:13 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:25:20 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:25:20 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:25:27 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:25:27 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:26:29 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:26:29 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:27:14 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:27:16 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:27:29 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:27:37 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:27:47 - WebTest - ERROR - [logger.py:93] - Timeout clicking element: a[href='/reset']
+2026-05-01 15:28:06 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 15:28:09 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:28:09 - WebTest - ERROR - [logger.py:93] - Test failed: test_open_menu
+2026-05-01 15:28:09 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:127: in test_open_menu
+    assert self.home_page.is_visible(self.home_page.logout_link), "菜单未打开"
+E   AssertionError: 菜单未打开
+E   assert False
+E    +  where False = is_visible("a[href='/logout']")
+E    +    where is_visible = <pages.home_page.HomePage object at 0x0000028FF40E9F90>.is_visible
+E    +      where <pages.home_page.HomePage object at 0x0000028FF40E9F90> = <tests.test_login.TestNavigation object at 0x0000028FF14E3390>.home_page
+E    +    and   "a[href='/logout']" = <pages.home_page.HomePage object at 0x0000028FF40E9F90>.logout_link
+E    +      where <pages.home_page.HomePage object at 0x0000028FF40E9F90> = <tests.test_login.TestNavigation object at 0x0000028FF14E3390>.home_page
+2026-05-01 15:28:10 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_inventory.html.png
+2026-05-01 15:28:26 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:28:28 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:28:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:29:00 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:29:18 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 15:29:30 - WebTest - ERROR - [logger.py:93] - Timeout clicking element: a[href='/reset']
+2026-05-01 15:29:31 - WebTest - ERROR - [logger.py:93] - Test failed: test_reset_app_state
+2026-05-01 15:29:31 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:140: in test_reset_app_state
+    self.home_page.reset_app_state()
+pages\home_page.py:32: in reset_app_state
+    self.click(self.reset_link)
+core\base_page.py:26: in click
+    self.page.locator(locator).click(timeout=timeout * 1000, force=force)
+.venv\Lib\site-packages\playwright\sync_api\_generated.py:15631: in click
+    self._sync(
+.venv\Lib\site-packages\playwright\_impl\_locator.py:162: in click
+    return await self._frame._click(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\playwright\_impl\_frame.py:566: in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+.venv\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+.venv\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("a[href='/reset']")
+2026-05-01 15:29:31 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_inventory.html.png
+2026-05-01 15:31:08 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:31:23 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:32:43 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:32:48 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:37:04 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:37:04 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:37:33 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:37:35 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:40:22 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 15:41:19 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_failure[standard_user-wrong_password-True]
+2026-05-01 15:41:19 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:31: in test_login_failure
+    login_page.navigate_to("/")
+pages\base_page.py:16: in navigate_to
+    self.page.goto(f"{base}{url}" if url.startswith('/') else f"{base}/{url}")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+E   Call log:
+E     - navigating to "https://www.saucedemo.com/", waiting until "load"
+2026-05-01 15:41:21 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_www.saucedemo.com.png
+2026-05-01 15:41:57 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:41:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:42:20 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 15:42:25 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Access to fetch at 'https://submit.backtrace.io/UNIVERSE/TOKEN/json' from origin 'https://www.saucedemo.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-05-01 15:42:25 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_FAILED
+2026-05-01 15:42:26 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:42:35 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:42:51 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_data_driven[user_data2]
+2026-05-01 15:42:51 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:48: in test_login_data_driven
+    login_page.navigate_to("/")
+pages\base_page.py:16: in navigate_to
+    self.page.goto(f"{base}{url}" if url.startswith('/') else f"{base}/{url}")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.saucedemo.com/
+E   Call log:
+E     - navigating to "https://www.saucedemo.com/", waiting until "load"
+2026-05-01 15:47:01 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:47:04 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:48:33 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_data_driven[user_data0]
+2026-05-01 15:48:33 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:48: in test_login_data_driven
+    login_page.navigate_to("/")
+pages\base_page.py:16: in navigate_to
+    self.page.goto(f"{base}{url}" if url.startswith('/') else f"{base}/{url}")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.saucedemo.com/
+E   Call log:
+E     - navigating to "https://www.saucedemo.com/", waiting until "load"
+2026-05-01 15:54:30 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 15:54:35 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:54:39 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:55:53 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:55:53 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:05 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:05 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:08 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Access to fetch at 'https://submit.backtrace.io/UNIVERSE/TOKEN/json' from origin 'https://www.saucedemo.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-05-01 15:56:08 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_FAILED
+2026-05-01 15:56:16 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:16 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:18 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Access to fetch at 'https://submit.backtrace.io/UNIVERSE/TOKEN/json' from origin 'https://www.saucedemo.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-05-01 15:56:18 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_FAILED
+2026-05-01 15:56:32 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:32 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:50 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:56:50 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 15:59:52 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 15:59:59 - WebTest - ERROR - [logger.py:93] - Test failed: test_close_menu
+2026-05-01 15:59:59 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:133: in test_close_menu
+    assert self.home_page.is_hidden(self.home_page.logout_link), "菜单未关闭"
+E   AssertionError: 菜单未关闭
+E   assert False
+E    +  where False = is_hidden('#logout_sidebar_link')
+E    +    where is_hidden = <pages.home_page.HomePage object at 0x00000264E34F2A50>.is_hidden
+E    +      where <pages.home_page.HomePage object at 0x00000264E34F2A50> = <tests.test_login.TestNavigation object at 0x00000264E3326990>.home_page
+E    +    and   '#logout_sidebar_link' = <pages.home_page.HomePage object at 0x00000264E34F2A50>.logout_link
+E    +      where <pages.home_page.HomePage object at 0x00000264E34F2A50> = <tests.test_login.TestNavigation object at 0x00000264E3326990>.home_page
+2026-05-01 15:59:59 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_inventory.html.png
+2026-05-01 16:00:21 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_CLOSED
+2026-05-01 16:00:36 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:04:07 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_failure[wrong_user-wrong_pass-True]
+2026-05-01 16:04:07 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:31: in test_login_failure
+    login_page.navigate_to("/")
+pages\base_page.py:16: in navigate_to
+    self.page.goto(f"{base}{url}" if url.startswith('/') else f"{base}/{url}")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+E   Call log:
+E     - navigating to "https://www.saucedemo.com/", waiting until "load"
+2026-05-01 16:11:34 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:36 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:36 - WebTest - ERROR - [logger.py:93] - [Page Error] The element has no supported sources.
+2026-05-01 16:11:52 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT
+2026-05-01 16:11:54 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:54 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:54 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:55 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:55 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:55 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+2026-05-01 16:11:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Access to video at 'https://asset.gvt1-cn.com/videoplayback/id/f2a5eee47ed9b4f9/itag/347/source/web_video_ads/xpc/EgVovf3BOg%3D%3D/ctier/L/acao/yes/ip/0.0.0.0/ipbits/0/expire/3900774086/sparams/acao,ctier,expire,id,ip,ipbits,itag,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms,source,xpc/signature/1AE4291B9BAD28E7DFF82FEAE5166E1E02AC9C23.6253C7366C948DAF0A11EE292C6705217D639AA8/key/cms1/cms_redirect/yes/met/1777623116,/mh/0B/mip/183.215.215.116/mm/42/mn/sn-ni57rn7e/ms/onc/mt/1777622572/mv/u/mvi/11/pl/22/rms/onc,onc/file/file.mp4' (redirected from 'https://gcdn.2mdn.net/videoplayback/id/f2a5eee47ed9b4f9/itag/347/source/web_video_ads/xpc/EgVovf3BOg%3D%3D/ctier/L/acao/yes/ip/0.0.0.0/ipbits/0/expire/3900774086/sparams/id,itag,source,xpc,ctier,acao,ip,ipbits,expire/signature/5D0942680A022E5C02495E57E71836DAF1FBB3E3.8A447F3134225F7722235946051C08001037066D/key/ck2/file/file.mp4') from origin 'https://googleads.g.doubleclick.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+2026-05-01 16:11:58 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_FAILED
+2026-05-01 16:11:58 - WebTest - ERROR - [logger.py:93] - [Page Error] The element has no supported sources.
+2026-05-01 16:12:15 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT
+2026-05-01 16:12:23 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:12:23 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:19: in test_login_success
+    page.wait_for_load_state("networkidle")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9152: in wait_for_load_state
+    self._sync(self._impl_obj.wait_for_load_state(state=state, timeout=timeout))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:572: in wait_for_load_state
+    return await self._main_frame.wait_for_load_state(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:273: in wait_for_load_state
+    return await self._wait_for_load_state_impl(state, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:301: in _wait_for_load_state_impl
+    await waiter.result()
+E   playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
+E   =========================== logs ===========================
+E   "domcontentloaded" event fired
+E   "load" event fired
+E   ============================================================
+2026-05-01 16:12:24 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 16:13:41 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:13:41 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:17: in test_login_success
+    login_page.navigate_to("/login")
+pages\base_page.py:16: in navigate_to
+    self.page.goto(f"{base}{url}" if url.startswith('/') else f"{base}/{url}")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://the-internet.herokuapp.com/login
+E   Call log:
+E     - navigating to "https://the-internet.herokuapp.com/login", waiting until "load"
+2026-05-01 16:15:21 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:15:21 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:18: in test_login_success
+    assert login_page.is_login_success(), "登录后未显示成功提示"
+E   AssertionError: 登录后未显示成功提示
+E   assert False
+E    +  where False = is_login_success()
+E    +    where is_login_success = <pages.login_page.LoginPage object at 0x000002EE36492270>.is_login_success
+2026-05-01 16:15:22 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.html.png
+2026-05-01 16:15:44 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:15:44 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:19: in test_login_success
+    assert login_page.is_login_success(), "登录后未显示成功提示"
+E   AssertionError: 登录后未显示成功提示
+E   assert False
+E    +  where False = is_login_success()
+E    +    where is_login_success = <pages.login_page.LoginPage object at 0x00000248D62BE120>.is_login_success
+2026-05-01 16:15:44 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.html.png
+2026-05-01 16:17:13 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:17:13 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:16: in test_login_success
+    login_page.navigate_to("/login.html")
+pages\base_page.py:19: in navigate_to
+    self.page.goto(f"{base}{url}" if url.startswith('/') else f"{base}/{url}")
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8888/login.html
+E   Call log:
+E     - navigating to "http://localhost:8888/login.html", waiting until "load"
+2026-05-01 16:17:56 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:17:56 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:19: in test_login_success
+    assert login_page.is_login_success(), "登录后未显示成功提示"
+E   AssertionError: 登录后未显示成功提示
+E   assert False
+E    +  where False = is_login_success()
+E    +    where is_login_success = <pages.login_page.LoginPage object at 0x000002877BB91E80>.is_login_success
+2026-05-01 16:17:56 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.html.png
+2026-05-01 16:19:08 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:19:08 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:18: in test_login_success
+    login_page.wait_for_selector(login_page.success_message, state="visible", timeout=5000)
+core\base_page.py:157: in wait_for_selector
+    self.page.locator(locator).wait_for(state=state_map.get(state, "visible"), timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:18074: in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:710: in wait_for
+    await self._frame.wait_for_selector(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:369: in wait_for_selector
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TargetClosedError: Locator.wait_for: Target page, context or browser has been closed
+E   Call log:
+E     - waiting for locator(".flash.success") to be visible
+E       106 × locator resolved to hidden <div id="successMessage" class="flash success">登录成功！欢迎回来。</div>
+2026-05-01 16:19:39 - WebTest - ERROR - [logger.py:93] - Test failed: test_login_success
+2026-05-01 16:19:39 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:19: in test_login_success
+    assert login_page.is_visible("#successMessage"), "登录后未显示成功提示"
+E   AssertionError: 登录后未显示成功提示
+E   assert False
+E    +  where False = is_visible('#successMessage')
+E    +    where is_visible = <pages.login_page.LoginPage object at 0x00000252C7FC1E80>.is_visible
+2026-05-01 16:19:39 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.html.png
+2026-05-01 16:20:48 - WebTest - ERROR - [logger.py:93] - Test failed: test_special_characters_input
+2026-05-01 16:20:48 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:108: in test_special_characters_input
+    assert special_text in value, f"特殊字符输入失败，实际值: {value}"
+E   AssertionError: 特殊字符输入失败，实际值: 
+E   assert '\u6d4b\u8bd5@#$%' in ''
+2026-05-01 16:20:48 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.html.png
+2026-05-01 16:22:01 - WebTest - ERROR - [logger.py:93] - Test failed: test_special_characters_input
+2026-05-01 16:22:01 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:108: in test_special_characters_input
+    assert special_text in value, f"特殊字符输入失败，实际值: {value}"
+E   AssertionError: 特殊字符输入失败，实际值: 
+E   assert 'test@#$%' in ''
+2026-05-01 16:22:02 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.html.png
+2026-05-01 16:49:09 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:49:09 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:49:26 - WebTest - ERROR - [logger.py:93] - Test failed: test_add_to_cart
+2026-05-01 16:49:26 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:81: in test_add_to_cart
+    page.wait_for_load_state("load")
+    ^^^^
+E   NameError: name 'page' is not defined
+2026-05-01 16:49:27 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_inventory.html.png
+2026-05-01 16:49:30 - WebTest - ERROR - [logger.py:93] - Test failed: test_go_to_cart
+2026-05-01 16:49:30 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_login.py:88: in test_go_to_cart
+    page.wait_for_load_state("load")
+    ^^^^
+E   NameError: name 'page' is not defined
+2026-05-01 16:49:31 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_inventory.html.png
+2026-05-01 16:49:40 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:50:50 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:50:50 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:51:19 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:51:19 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:52:54 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:52:54 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:53:22 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:55:33 - WebTest - ERROR - [logger.py:93] - Test failed: test_clear_input
+2026-05-01 16:55:33 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_inputs.py:14: in test_clear_input
+    login_page.input_username("test")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'LoginPage' object has no attribute 'input_username'
+2026-05-01 16:55:33 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_www.saucedemo.com.png
+2026-05-01 16:56:15 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:56:15 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:56:37 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:56:47 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:56:49 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:56:50 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:01 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:02 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:18 - WebTest - ERROR - [logger.py:93] - Test failed: test_complete_login_flow
+2026-05-01 16:57:18 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:16: in test_complete_login_flow
+    login_page.login("practice", "password")
+pages\login_page.py:16: in login
+    self.clear(self.username_input)
+core\base_page.py:215: in clear
+    self.page.locator(locator).clear(timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:16030: in clear
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:224: in clear
+    await self._frame._fill(self._selector, value="", title="Clear", **params)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:619: in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.clear: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#user-name")
+2026-05-01 16:57:18 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 16:57:22 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:57:24 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:25 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:35 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:36 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:57:53 - WebTest - ERROR - [logger.py:93] - Test failed: test_navigate_to_home_after_login
+2026-05-01 16:57:53 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:24: in test_navigate_to_home_after_login
+    login_page.login("practice", "password")
+pages\login_page.py:16: in login
+    self.clear(self.username_input)
+core\base_page.py:215: in clear
+    self.page.locator(locator).clear(timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:16030: in clear
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:224: in clear
+    await self._frame._fill(self._selector, value="", title="Clear", **params)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:619: in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.clear: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#user-name")
+2026-05-01 16:57:53 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 16:58:02 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:58:03 - WebTest - ERROR - [logger.py:93] - Test failed: test_new_tab
+2026-05-01 16:58:03 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:47: in test_new_tab
+    new_page = login_page.new_tab("/login")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+core\base_page.py:265: in new_tab
+    new_page.goto(url)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:9054: in goto
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:153: in goto
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL
+E   Call log:
+E     - navigating to "/login", waiting until "load"
+2026-05-01 16:58:03 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 16:58:06 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:58:10 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:58:22 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:58:27 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:58:28 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:58:30 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:58:40 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:58:42 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:58:58 - WebTest - ERROR - [logger.py:93] - Test failed: test_wait_for_selector
+2026-05-01 16:58:58 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:68: in test_wait_for_selector
+    login_page.wait_for_selector(login_page.login_button, state="visible")
+core\base_page.py:157: in wait_for_selector
+    self.page.locator(locator).wait_for(state=state_map.get(state, "visible"), timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:18074: in wait_for
+    self._sync(self._impl_obj.wait_for(timeout=timeout, state=state))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:710: in wait_for
+    await self._frame.wait_for_selector(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:369: in wait_for_selector
+    await self._channel.send(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#login-button") to be visible
+2026-05-01 16:58:58 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 16:59:03 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:59:04 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:59:05 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:59:24 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 16:59:26 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:59:26 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:59:37 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:59:38 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 16:59:54 - WebTest - ERROR - [logger.py:93] - Test failed: test_button_enabled_state
+2026-05-01 16:59:54 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:85: in test_button_enabled_state
+    assert login_page.is_enabled(login_page.login_button), "登录按钮未启用"
+E   AssertionError: 登录按钮未启用
+E   assert False
+E    +  where False = is_enabled('#login-button')
+E    +    where is_enabled = <pages.login_page.LoginPage object at 0x000002097DF7E650>.is_enabled
+E    +    and   '#login-button' = <pages.login_page.LoginPage object at 0x000002097DF7E650>.login_button
+2026-05-01 16:59:55 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 16:59:59 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:03 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:07 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:10 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:14 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:18 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:22 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:00:22 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:00:33 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:00:34 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:00:50 - WebTest - ERROR - [logger.py:93] - Test failed: test_wrong_credentials_error
+2026-05-01 17:00:50 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:144: in test_wrong_credentials_error
+    login_page.login("wrong", "wrong")
+pages\login_page.py:16: in login
+    self.clear(self.username_input)
+core\base_page.py:215: in clear
+    self.page.locator(locator).clear(timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:16030: in clear
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:224: in clear
+    await self._frame._fill(self._selector, value="", title="Clear", **params)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:619: in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.clear: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#user-name")
+2026-05-01 17:00:50 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 17:00:54 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:00:56 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:05 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:09 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:19 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:25 - WebTest - ERROR - [logger.py:93] - Test failed: test_get_error_message
+2026-05-01 17:01:25 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:151: in test_get_error_message
+    login_page.login("wrong", "wrong")
+pages\login_page.py:16: in login
+    self.clear(self.username_input)
+core\base_page.py:215: in clear
+    self.page.locator(locator).clear(timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:16030: in clear
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:224: in clear
+    await self._frame._fill(self._selector, value="", title="Clear", **params)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:619: in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.clear: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#user-name")
+2026-05-01 17:01:25 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 17:01:30 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:01:32 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:32 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:43 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:01:43 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:02:01 - WebTest - ERROR - [logger.py:93] - Test failed: test_empty_form_submission
+2026-05-01 17:02:01 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:163: in test_empty_form_submission
+    login_page.login("", "")
+pages\login_page.py:16: in login
+    self.clear(self.username_input)
+core\base_page.py:215: in clear
+    self.page.locator(locator).clear(timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:16030: in clear
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:224: in clear
+    await self._frame._fill(self._selector, value="", title="Clear", **params)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:619: in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.clear: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#user-name")
+2026-05-01 17:02:01 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 17:02:06 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 404 ()
+2026-05-01 17:02:08 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:02:08 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:02:19 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:02:20 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:02:36 - WebTest - ERROR - [logger.py:93] - Test failed: test_partial_form_submission
+2026-05-01 17:02:36 - WebTest - ERROR - [logger.py:93] - Failure details: tests\test_order.py:170: in test_partial_form_submission
+    login_page.login("practice", "")
+pages\login_page.py:16: in login
+    self.clear(self.username_input)
+core\base_page.py:215: in clear
+    self.page.locator(locator).clear(timeout=timeout * 1000)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\sync_api\_generated.py:16030: in clear
+    self._sync(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_locator.py:224: in clear
+    await self._frame._fill(self._selector, value="", title="Clear", **params)
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_frame.py:619: in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+C:\Users\hubo\miniconda3\Lib\site-packages\playwright\_impl\_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.TimeoutError: Locator.clear: Timeout 30000ms exceeded.
+E   Call log:
+E     - waiting for locator("#user-name")
+2026-05-01 17:02:36 - WebTest - ERROR - [logger.py:93] - Test failed, screenshot saved: ./reports/fail_login.png
+2026-05-01 17:04:07 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:04:07 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:04:39 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:04:40 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:07:39 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)
+2026-05-01 17:07:39 - WebTest - ERROR - [logger.py:93] - [Browser Console Error] Failed to load resource: the server responded with a status of 401 (Unauthorized)

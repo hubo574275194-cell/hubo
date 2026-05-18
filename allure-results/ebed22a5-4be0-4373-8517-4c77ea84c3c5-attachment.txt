@@ -1,0 +1,2 @@
+2026-05-14 16:41:26,101 - WebTest - INFO - 开始执行测试用例: test_bearer_auth
+2026-05-14 16:41:26,103 - WebTest - INFO - 测试用例执行完成: test_bearer_auth

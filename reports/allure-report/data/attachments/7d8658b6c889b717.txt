@@ -1,0 +1,2 @@
+2026-05-03 15:59:40,361 - WebTest - INFO - 开始执行测试用例: test_login_button_visible
+2026-05-03 15:59:41,942 - WebTest - INFO - 测试用例执行完成: test_login_button_visible

@@ -1,0 +1,2 @@
+2026-05-03 15:59:55,048 - WebTest - INFO - 开始执行测试用例: test_login_data_driven[user_data1]
+2026-05-03 15:59:56,780 - WebTest - INFO - 测试用例执行完成: test_login_data_driven[user_data1]

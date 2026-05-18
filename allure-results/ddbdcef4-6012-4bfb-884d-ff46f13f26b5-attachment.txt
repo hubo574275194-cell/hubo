@@ -1,0 +1,4 @@
+2026-05-14 16:41:20,625 - WebTest - INFO - 开始执行测试用例: test_put_request
+2026-05-14 16:41:20,627 - WebTest - INFO - API Request: PUT https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:21,190 - WebTest - INFO - API Response: 200
+2026-05-14 16:41:21,192 - WebTest - INFO - 测试用例执行完成: test_put_request

@@ -1,0 +1,2 @@
+2026-05-14 16:43:22,678 - WebTest - INFO - 开始执行测试用例: test_capture_full_page_screenshot
+2026-05-14 16:43:24,854 - WebTest - INFO - 测试用例执行完成: test_capture_full_page_screenshot

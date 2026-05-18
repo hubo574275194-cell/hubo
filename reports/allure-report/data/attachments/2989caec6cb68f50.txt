@@ -1,0 +1,2 @@
+2026-05-03 16:00:36,608 - WebTest - INFO - 开始执行测试用例: test_new_tab
+2026-05-03 16:00:37,785 - WebTest - INFO - 测试用例执行完成: test_new_tab

@@ -1,0 +1,2 @@
+2026-05-14 16:41:26,113 - WebTest - INFO - 开始执行测试用例: test_custom_auth_type
+2026-05-14 16:41:26,115 - WebTest - INFO - 测试用例执行完成: test_custom_auth_type

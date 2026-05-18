@@ -1,0 +1,187 @@
+2026-05-14 16:41:18 [    INFO] WebTest - 开始执行测试用例: test_get_request
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.address`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.address` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.automotive`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.automotive` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.bank`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.barcode`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.barcode` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.color`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.color` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.company`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.company` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.credit_card` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.currency`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Provider `faker.providers.currency` has been localized to `en_US`.
+2026-05-14 16:41:18 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.date_time`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.date_time` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.geo`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.geo` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.internet`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.internet` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.isbn`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.isbn` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.job`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.job` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.lorem`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.lorem` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.misc`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.misc` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.passport`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.passport` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.person`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.person` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.phone_number` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Looking for locale `en_US` in provider `faker.providers.ssn`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.ssn` has been localized to `en_US`.
+2026-05-14 16:41:19 [   DEBUG] faker.factory - Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-05-14 16:41:19 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:19 [   DEBUG] urllib3.connectionpool - Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2026-05-14 16:41:20 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /posts/1 HTTP/1.1" 200 None
+2026-05-14 16:41:20 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:20 [    INFO] WebTest - 测试用例执行完成: test_get_request
+2026-05-14 16:41:20 [    INFO] WebTest - 开始执行测试用例: test_post_request
+2026-05-14 16:41:20 [    INFO] WebTest - API Request: POST https://jsonplaceholder.typicode.com/posts
+2026-05-14 16:41:20 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 65
+2026-05-14 16:41:20 [    INFO] WebTest - API Response: 201
+2026-05-14 16:41:20 [    INFO] WebTest - 测试用例执行完成: test_post_request
+2026-05-14 16:41:20 [    INFO] WebTest - 开始执行测试用例: test_put_request
+2026-05-14 16:41:20 [    INFO] WebTest - API Request: PUT https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:21 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "PUT /posts/1 HTTP/1.1" 200 None
+2026-05-14 16:41:21 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:21 [    INFO] WebTest - 测试用例执行完成: test_put_request
+2026-05-14 16:41:21 [    INFO] WebTest - 开始执行测试用例: test_delete_request
+2026-05-14 16:41:21 [    INFO] WebTest - API Request: DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:21 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "DELETE /posts/1 HTTP/1.1" 200 2
+2026-05-14 16:41:21 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:21 [    INFO] WebTest - 测试用例执行完成: test_delete_request
+2026-05-14 16:41:21 [    INFO] WebTest - 开始执行测试用例: test_custom_headers
+2026-05-14 16:41:21 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:21 [   DEBUG] urllib3.connectionpool - Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2026-05-14 16:41:22 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /posts/1 HTTP/1.1" 200 None
+2026-05-14 16:41:22 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:22 [    INFO] WebTest - 测试用例执行完成: test_custom_headers
+2026-05-14 16:41:22 [    INFO] WebTest - 开始执行测试用例: test_parametrized_get[1-200]
+2026-05-14 16:41:22 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/posts/1
+2026-05-14 16:41:22 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /posts/1 HTTP/1.1" 200 None
+2026-05-14 16:41:22 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:22 [    INFO] WebTest - 测试用例执行完成: test_parametrized_get[1-200]
+2026-05-14 16:41:22 [    INFO] WebTest - 开始执行测试用例: test_parametrized_get[100-200]
+2026-05-14 16:41:22 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/posts/100
+2026-05-14 16:41:23 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /posts/100 HTTP/1.1" 200 None
+2026-05-14 16:41:23 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:23 [    INFO] WebTest - 测试用例执行完成: test_parametrized_get[100-200]
+2026-05-14 16:41:23 [    INFO] WebTest - 开始执行测试用例: test_parametrized_get[999-404]
+2026-05-14 16:41:23 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/posts/999
+2026-05-14 16:41:23 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /posts/999 HTTP/1.1" 404 2
+2026-05-14 16:41:23 [    INFO] WebTest - API Response: 404
+2026-05-14 16:41:23 [    INFO] WebTest - 测试用例执行完成: test_parametrized_get[999-404]
+2026-05-14 16:41:23 [    INFO] WebTest - 开始执行测试用例: test_get_users
+2026-05-14 16:41:23 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/users
+2026-05-14 16:41:23 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /users HTTP/1.1" 200 1847
+2026-05-14 16:41:23 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:23 [    INFO] WebTest - 测试用例执行完成: test_get_users
+2026-05-14 16:41:23 [    INFO] WebTest - 开始执行测试用例: test_get_single_user
+2026-05-14 16:41:23 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/users/1
+2026-05-14 16:41:23 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /users/1 HTTP/1.1" 200 None
+2026-05-14 16:41:23 [    INFO] WebTest - API Response: 200
+2026-05-14 16:41:23 [    INFO] WebTest - 测试用例执行完成: test_get_single_user
+2026-05-14 16:41:23 [    INFO] WebTest - 开始执行测试用例: test_404_error
+2026-05-14 16:41:23 [    INFO] WebTest - API Request: GET https://jsonplaceholder.typicode.com/nonexistent
+2026-05-14 16:41:23 [   DEBUG] urllib3.connectionpool - https://jsonplaceholder.typicode.com:443 "GET /nonexistent HTTP/1.1" 404 2
+2026-05-14 16:41:23 [    INFO] WebTest - API Response: 404
+2026-05-14 16:41:23 [    INFO] WebTest - 测试用例执行完成: test_404_error
+2026-05-14 16:41:23 [    INFO] WebTest - 开始执行测试用例: test_request_timeout
+2026-05-14 16:41:23 [    INFO] WebTest - API Request: GET https://httpbin.org/delay/10
+2026-05-14 16:41:23 [   DEBUG] urllib3.connectionpool - Starting new HTTPS connection (1): httpbin.org:443
+2026-05-14 16:41:26 [    INFO] WebTest - 测试用例执行完成: test_request_timeout
+2026-05-14 16:41:26 [    INFO] WebTest - 开始执行测试用例: test_bearer_auth
+2026-05-14 16:41:26 [    INFO] WebTest - 测试用例执行完成: test_bearer_auth
+2026-05-14 16:41:26 [    INFO] WebTest - 开始执行测试用例: test_clear_auth_token
+2026-05-14 16:41:26 [    INFO] WebTest - 测试用例执行完成: test_clear_auth_token
+2026-05-14 16:41:26 [    INFO] WebTest - 开始执行测试用例: test_custom_auth_type
+2026-05-14 16:41:26 [    INFO] WebTest - 测试用例执行完成: test_custom_auth_type
+2026-05-14 16:41:26 [    INFO] WebTest - 开始执行测试用例: test_add_to_cart
+2026-05-14 16:41:26 [   DEBUG] asyncio - Using proactor: IocpProactor
+2026-05-14 16:41:33 [    INFO] WebTest - 测试用例执行完成: test_add_to_cart
+2026-05-14 16:41:33 [    INFO] WebTest - 开始执行测试用例: test_go_to_cart
+2026-05-14 16:41:36 [    INFO] WebTest - 测试用例执行完成: test_go_to_cart
+2026-05-14 16:41:36 [    INFO] WebTest - 开始执行测试用例: test_clear_input
+2026-05-14 16:41:38 [    INFO] WebTest - 测试用例执行完成: test_clear_input
+2026-05-14 16:41:39 [    INFO] WebTest - 开始执行测试用例: test_login_button_visible
+2026-05-14 16:41:41 [    INFO] WebTest - 测试用例执行完成: test_login_button_visible
+2026-05-14 16:41:41 [    INFO] WebTest - 开始执行测试用例: test_login_button_enabled
+2026-05-14 16:41:43 [    INFO] WebTest - 测试用例执行完成: test_login_button_enabled
+2026-05-14 16:41:43 [    INFO] WebTest - 开始执行测试用例: test_login_success
+2026-05-14 16:41:46 [    INFO] WebTest - 测试用例执行完成: test_login_success
+2026-05-14 16:41:46 [    INFO] WebTest - 开始执行测试用例: test_login_failure[wrong_user-wrong_pass]
+2026-05-14 16:41:48 [    INFO] WebTest - 测试用例执行完成: test_login_failure[wrong_user-wrong_pass]
+2026-05-14 16:41:49 [    INFO] WebTest - 开始执行测试用例: test_login_failure[-]
+2026-05-14 16:41:50 [    INFO] WebTest - 测试用例执行完成: test_login_failure[-]
+2026-05-14 16:41:51 [    INFO] WebTest - 开始执行测试用例: test_login_failure[standard_user-wrong_password]
+2026-05-14 16:41:53 [    INFO] WebTest - 测试用例执行完成: test_login_failure[standard_user-wrong_password]
+2026-05-14 16:41:53 [    INFO] WebTest - 开始执行测试用例: test_login_data_driven[user_data0]
+2026-05-14 16:41:55 [    INFO] WebTest - 测试用例执行完成: test_login_data_driven[user_data0]
+2026-05-14 16:41:56 [    INFO] WebTest - 开始执行测试用例: test_login_data_driven[user_data1]
+2026-05-14 16:41:58 [    INFO] WebTest - 测试用例执行完成: test_login_data_driven[user_data1]
+2026-05-14 16:41:58 [    INFO] WebTest - 开始执行测试用例: test_login_data_driven[user_data2]
+2026-05-14 16:42:05 [    INFO] WebTest - 测试用例执行完成: test_login_data_driven[user_data2]
+2026-05-14 16:42:06 [    INFO] WebTest - 开始执行测试用例: test_locked_user_login
+2026-05-14 16:42:08 [    INFO] WebTest - 测试用例执行完成: test_locked_user_login
+2026-05-14 16:42:08 [    INFO] WebTest - 开始执行测试用例: test_empty_username_login
+2026-05-14 16:42:10 [    INFO] WebTest - 测试用例执行完成: test_empty_username_login
+2026-05-14 16:42:11 [    INFO] WebTest - 开始执行测试用例: test_empty_password_login
+2026-05-14 16:42:32 [    INFO] WebTest - 测试用例执行完成: test_empty_password_login
+2026-05-14 16:42:32 [    INFO] WebTest - 开始执行测试用例: test_logout_after_login
+2026-05-14 16:42:35 [    INFO] WebTest - 测试用例执行完成: test_logout_after_login
+2026-05-14 16:42:36 [    INFO] WebTest - 开始执行测试用例: test_open_menu
+2026-05-14 16:42:38 [    INFO] WebTest - 测试用例执行完成: test_open_menu
+2026-05-14 16:42:38 [    INFO] WebTest - 开始执行测试用例: test_close_menu
+2026-05-14 16:42:47 [    INFO] WebTest - 测试用例执行完成: test_close_menu
+2026-05-14 16:42:47 [    INFO] WebTest - 开始执行测试用例: test_navigate_to_login
+2026-05-14 16:42:49 [    INFO] WebTest - 测试用例执行完成: test_navigate_to_login
+2026-05-14 16:42:49 [    INFO] WebTest - 开始执行测试用例: test_get_current_url
+2026-05-14 16:42:51 [    INFO] WebTest - 测试用例执行完成: test_get_current_url
+2026-05-14 16:42:52 [    INFO] WebTest - 开始执行测试用例: test_complete_login_flow
+2026-05-14 16:42:54 [    INFO] WebTest - 测试用例执行完成: test_complete_login_flow
+2026-05-14 16:42:54 [    INFO] WebTest - 开始执行测试用例: test_navigate_to_home_after_login
+2026-05-14 16:42:56 [    INFO] WebTest - 测试用例执行完成: test_navigate_to_home_after_login
+2026-05-14 16:42:56 [    INFO] WebTest - 开始执行测试用例: test_login_state
+2026-05-14 16:42:58 [    INFO] WebTest - 测试用例执行完成: test_login_state
+2026-05-14 16:42:59 [    INFO] WebTest - 开始执行测试用例: test_new_tab
+2026-05-14 16:43:00 [    INFO] WebTest - 测试用例执行完成: test_new_tab
+2026-05-14 16:43:01 [    INFO] WebTest - 开始执行测试用例: test_wait_for_load_state
+2026-05-14 16:43:05 [    INFO] WebTest - 测试用例执行完成: test_wait_for_load_state
+2026-05-14 16:43:05 [    INFO] WebTest - 开始执行测试用例: test_wait_for_selector
+2026-05-14 16:43:07 [    INFO] WebTest - 测试用例执行完成: test_wait_for_selector
+2026-05-14 16:43:08 [    INFO] WebTest - 开始执行测试用例: test_input_enabled_state
+2026-05-14 16:43:10 [    INFO] WebTest - 测试用例执行完成: test_input_enabled_state
+2026-05-14 16:43:10 [    INFO] WebTest - 开始执行测试用例: test_button_enabled_state
+2026-05-14 16:43:12 [    INFO] WebTest - 测试用例执行完成: test_button_enabled_state
+2026-05-14 16:43:12 [    INFO] WebTest - 开始执行测试用例: test_scroll_by
+2026-05-14 16:43:15 [    INFO] WebTest - 测试用例执行完成: test_scroll_by
+2026-05-14 16:43:16 [    INFO] WebTest - 开始执行测试用例: test_get_cookies
+2026-05-14 16:43:17 [    INFO] WebTest - 测试用例执行完成: test_get_cookies
+2026-05-14 16:43:18 [    INFO] WebTest - 开始执行测试用例: test_clear_cookies
+2026-05-14 16:43:19 [    INFO] WebTest - 测试用例执行完成: test_clear_cookies
+2026-05-14 16:43:20 [    INFO] WebTest - 开始执行测试用例: test_capture_page_screenshot
+2026-05-14 16:43:22 [    INFO] WebTest - 测试用例执行完成: test_capture_page_screenshot
+2026-05-14 16:43:22 [    INFO] WebTest - 开始执行测试用例: test_capture_full_page_screenshot
+2026-05-14 16:43:24 [    INFO] WebTest - 测试用例执行完成: test_capture_full_page_screenshot
+2026-05-14 16:43:25 [    INFO] WebTest - 开始执行测试用例: test_wrong_credentials_error
+2026-05-14 16:43:27 [    INFO] WebTest - 测试用例执行完成: test_wrong_credentials_error
+2026-05-14 16:43:27 [    INFO] WebTest - 开始执行测试用例: test_get_error_message
+2026-05-14 16:43:30 [    INFO] WebTest - 测试用例执行完成: test_get_error_message
+2026-05-14 16:43:30 [    INFO] WebTest - 开始执行测试用例: test_empty_form_submission
+2026-05-14 16:43:39 [    INFO] WebTest - 测试用例执行完成: test_empty_form_submission
+2026-05-14 16:43:40 [    INFO] WebTest - 开始执行测试用例: test_partial_form_submission
+2026-05-14 16:43:42 [    INFO] WebTest - 测试用例执行完成: test_partial_form_submission

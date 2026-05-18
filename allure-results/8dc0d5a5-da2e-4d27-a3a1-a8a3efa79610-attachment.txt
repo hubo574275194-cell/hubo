@@ -1,0 +1,5 @@
+[32mINFO    [0m WebTest:logger.py:112 开始执行测试用例: test_post_request
+[32mINFO    [0m WebTest:logger.py:112 API Request: POST https://jsonplaceholder.typicode.com/posts
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "POST /posts HTTP/1.1" 201 65
+[32mINFO    [0m WebTest:logger.py:112 API Response: 201
+[32mINFO    [0m WebTest:logger.py:112 测试用例执行完成: test_post_request

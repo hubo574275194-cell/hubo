@@ -1,0 +1,15 @@
+base_url: "https://www.saucedemo.com"
+api_base_url: "https://jsonplaceholder.typicode.com"
+browser: "chromium"
+headless: false
+timeout: 30000
+navigation_timeout: 60000
+api_timeout: 30
+viewport:
+  width: 1920
+  height: 1080
+slow_mo: 0
+implicit_wait: 10000
+screenshot_on_failure: true
+log_level: "INFO"
+log_file: "./logs/webtest.log"

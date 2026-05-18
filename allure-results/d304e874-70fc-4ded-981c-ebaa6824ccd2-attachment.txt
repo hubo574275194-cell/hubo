@@ -1,0 +1,2 @@
+2026-05-14 16:41:51,419 - WebTest - INFO - 开始执行测试用例: test_login_failure[standard_user-wrong_password]
+2026-05-14 16:41:53,254 - WebTest - INFO - 测试用例执行完成: test_login_failure[standard_user-wrong_password]

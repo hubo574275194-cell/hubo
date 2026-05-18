@@ -1,0 +1,5 @@
+[32mINFO    [0m WebTest:logger.py:112 开始执行测试用例: test_parametrized_get[999-404]
+[32mINFO    [0m WebTest:logger.py:112 API Request: GET https://jsonplaceholder.typicode.com/posts/999
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://jsonplaceholder.typicode.com:443 "GET /posts/999 HTTP/1.1" 404 2
+[32mINFO    [0m WebTest:logger.py:112 API Response: 404
+[32mINFO    [0m WebTest:logger.py:112 测试用例执行完成: test_parametrized_get[999-404]
